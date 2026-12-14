@@ -1,0 +1,9 @@
+node_modules
+uploads
+prisma/dev.db
+prisma/dev.db-journal
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
